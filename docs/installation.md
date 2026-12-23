@@ -1,3 +1,8 @@
+---
+title: Install fastapi-inspector
+description: Install fastapi-inspector from PyPI with pip, or set up a development install with the test and docs extras.
+---
+
 # Installation
 
 ## Runtime install
