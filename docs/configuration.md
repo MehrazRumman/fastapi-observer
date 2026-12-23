@@ -1,3 +1,8 @@
+---
+title: Configure FastAPI Request Logging
+description: ObserverConfig options for fastapi-inspector - handlers, log format, path and method filters, body capture and redaction.
+---
+
 # Configuration
 
 `ObserverConfig` controls request selection, output handlers, body capture, and redaction.
