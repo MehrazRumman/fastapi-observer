@@ -1,3 +1,8 @@
+---
+title: FastAPI Console and File Log Handlers
+description: Send FastAPI logs to the console or to rotating files with the fastapi-inspector handlers.
+---
+
 # Handlers
 
 The package currently ships with console and file logging handlers.
