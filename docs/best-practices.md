@@ -1,3 +1,8 @@
+---
+title: FastAPI Logging Best Practices
+description: Practical FastAPI logging advice - skip noisy endpoints, redact secrets, limit body size and use JSON logs.
+---
+
 # Best Practices
 
 - Exclude noisy endpoints such as `/health` and `/metrics`
