@@ -1,3 +1,8 @@
+---
+title: fastapi-inspector API Reference
+description: Reference for the classes, filters and helper functions exported by the fastapi-inspector package.
+---
+
 # API Reference
 
 ## Top-level exports

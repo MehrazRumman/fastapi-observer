@@ -1,3 +1,8 @@
+---
+title: Add fastapi-inspector to an Existing FastAPI App
+description: Move an existing FastAPI app or logging setup to fastapi-inspector step by step.
+---
+
 # Migration
 
 ## From a plain FastAPI app

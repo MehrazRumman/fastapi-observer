@@ -1,3 +1,8 @@
+---
+title: FastAPI Request Log Dashboard
+description: View, fetch and clear stored FastAPI request events with the fastapi-inspector dashboard app.
+---
+
 # Dashboard
 
 `build_dashboard_app()` creates a small FastAPI application for inspecting stored events.

@@ -1,3 +1,8 @@
+---
+title: FastAPI Logging Middleware and Dashboard
+description: fastapi-inspector adds structured request and response logging to FastAPI apps, with JSON or text output, event storage and a built-in dashboard.
+---
+
 # FastAPI Inspector
 
 FastAPI Inspector provides structured logging building blocks for FastAPI projects.

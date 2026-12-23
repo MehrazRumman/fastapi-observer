@@ -1,3 +1,8 @@
+---
+title: Log FastAPI Requests and Responses - Quickstart
+description: Add request and response logging to a FastAPI app with ObserverMiddleware and ObserverConfig.
+---
+
 # Quickstart
 
 Add the middleware to a FastAPI app and choose the logging behavior through `ObserverConfig`.
